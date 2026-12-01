@@ -11,7 +11,7 @@ the admin — no code changes needed.
 
 Originally a static site (v1); v2 adds the server, database and admin.
 
-**🔗 Live demo (static, GitHub Pages):** https://iyaash-ahmed.github.io/creativeconnect/
+**Live demo (static, GitHub Pages):** https://iyaash-ahmed.github.io/creativeconnect/
 
 > The GitHub Pages demo is the **public marketing site only** — booking uses a
 > WhatsApp/email fallback, and there is **no admin dashboard or database** (Pages
